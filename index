@@ -1,0 +1,13 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>Web Chat Test</title>
+</head>
+<body>
+  <h1>Web chat test page</h1>
+  <p>The chat button should appear in the corner.</p>
+
+  <!-- Paste Yeastar web chat snippet here -->
+</body>
+</html>
